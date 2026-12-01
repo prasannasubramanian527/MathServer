@@ -16,7 +16,7 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import path
-from MathServer.mathproject.mathapp import views
+from mathapp import views
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('areaofsurface/',views.surfacearea,name="areaofsurface"),
